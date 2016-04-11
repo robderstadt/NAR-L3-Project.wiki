@@ -4,15 +4,24 @@ My NAR Level 3 project is based off the <a href="https://www.wildmanrocketry.com
 
 # Design
 
-The stock Wildman kit consists of the following parts:
+The stock Wildman kit consists of the following parts (the weights indicated are of the actual parts I recieved):
 
-* 8" x 25" slotted fiberglass booster
-* 8" x 25" fiberglass payload tube
-* 8" x 12" fiberglass coupler
-* 8" 4-1 ogive fiberglass nosecone
-* 3/16" G10 fiberglass fins
-* 2 G10 coupler rings
-* 2 G10 airframe rings
-* G10 airframe bulkplate
-* G10 coupler bulkplate
-* 98mm 2-piece fiberglass motor mount
+* 8" x 25" slotted fiberglass booster - 
+* 8" x 25" fiberglass payload tube - 
+* 8" x 12" fiberglass coupler - 
+* 8" 4-1 ogive fiberglass nosecone - 
+* 3/16" G10 fiberglass fins - 
+* 2 G10 coupler rings - 
+* 2 G10 airframe rings - 
+* G10 airframe bulkplate - 
+* G10 coupler bulkplate - 
+* 98mm 2-piece fiberglass motor mount (12" - , 15")
+
+In addition to these, the following will be used to completed construction:
+
+* 
+*
+*
+*
+
+# Construction
