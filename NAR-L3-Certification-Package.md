@@ -10,19 +10,19 @@ The stock Wildman kit consists of the following parts (the weights indicated are
 * 8" x 25" fiberglass payload tube - 
 * 8" x 12" fiberglass coupler - 
 * 8" 4-1 ogive fiberglass nosecone - 
-* 3/16" G10 fiberglass fins - 
-* 2 G10 coupler rings - 
-* 2 G10 airframe rings - 
-* G10 airframe bulkplate - 
-* G10 coupler bulkplate - 
-* 98mm 2-piece fiberglass motor mount (12" - , 15")
+* 3/16" G10 fiberglass fins - 21.1 oz each
+* 2 G10 coupler rings -  4.8 oz each
+* 2 G10 airframe rings - 5.3 oz each
+* G10 airframe bulkplate - 7.3 oz
+* G10 coupler bulkplate - 6.8 oz
+* 98mm 2-piece fiberglass motor mount (12" - 11.9 oz, 15" - 15.4 oz)
 
 In addition to these, the following will be used to completed construction:
 
-* 
-*
-*
-*
+* Aeropack 98mm retainer
+* SC Precision thrust plate
+* APE removable bulkhead 
+* APE electronics trays drilled for Telemetrum
 
 # Electronics & Deployment Configuration
 
