@@ -17,12 +17,15 @@ The stock Wildman kit consists of the following parts (the weights indicated are
 * G10 coupler bulkplate - 6.8 oz
 * 98mm 2-piece fiberglass motor mount (12" - 11.9 oz, 15" - 15.4 oz)
 
-In addition to these, the following will be used to completed construction:
+In addition to these, the following will be used to complete construction:
 
 * Aeropack 98mm retainer
 * SC Precision thrust plate
 * APE removable bulkhead 
 * APE electronics trays drilled for Telemetrum
+* Aeropoxy
+* JB Weld
+* Carbon filler
 
 # Electronics & Deployment Configuration
 
