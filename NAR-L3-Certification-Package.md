@@ -48,3 +48,5 @@ The coupler forms a payload bay (albeit with the motor mount running through it 
 _I am also considering adding two micro USB panel mounts to this configuration to allow the Telemetrum to be accessed without taking the entire payload bay apart._
 
 # Construction
+
+Construction will largely follow the <a href="https://www.wildmanrocketry.com/productimages/Instructions/Wildman/GizmoXLDD.pdf">guide provided by Wildman Rocketry</a>. The actual process for this model are detailed below.
