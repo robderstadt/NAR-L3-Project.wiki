@@ -37,6 +37,10 @@ In addition to these, the following will be used to complete construction:
 * 4 x Molex locking connectors
 * 2 x rotary switches
 
+Two identical flight computers will be setup, one as a primary, the other as backup. 
 
+The coupler forms a payload bay (albeit with the motor mount running through it in this case) with two end-caps held together by 1/4" stainless steel all-thread. Each Telemetrum, it's battery and rotary switch will be mounted to a fiberglass sled that is then mounted to the all-thread stringers. Access to the rotary switch will be made through two small holes (drilled through the coupler and body tube). This allows each flight computer to be powered on/off independently by inserting a screwdriver through the access hole to reach the rotary switch. A Molex wiring harness will be used to connect the Telemetrem terminals (apogee, primary and battery) to the switch and terminal blocks. Each coupler/av-bay bulkhead will have a quad screw terminal mounted to it on the outward facing side and will be connected to the electronics harness through a small wire-size hole. Each bulkhead will also have two aluminum ejection charge canisters mounted on the outward facing side. These can be charged and wired with an electric match/ignitor that connects directly to the screw terminal. 
+
+_I am also considering adding two micro USB panel mounts to this configuration to allow the Telemetrum to be accessed without taking the entire payload bay apart._
 
 # Construction
