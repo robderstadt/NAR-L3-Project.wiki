@@ -26,9 +26,7 @@ In addition to these, the following will be used to complete construction:
 * Aeropoxy
 * JB Weld
 * Carbon filler
-* 8 x brass standoffs 
-* 2 x quad screw terminals and mounting bolts
-* 4 x machined aluminum ejection charge caps
+
 
 # Electronics & Deployment Configuration
 
@@ -36,6 +34,12 @@ In addition to these, the following will be used to complete construction:
 * 2 x Lithium Ion Polymer Battery - 3.7v 2500mAh
 * 4 x Molex locking connectors
 * 2 x rotary switches
+* 8 x brass standoffs
+* 2 x quad screw terminals and mounting bolts
+* 4 x machined aluminum ejection charge caps
+* 2 x pre-sewn shock cords (length, size TBD).
+* 6 x quicklinks
+* 2 x swivels
 
 Two identical flight computers will be setup, one as a primary, the other as backup. 
 
