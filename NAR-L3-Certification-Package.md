@@ -11,8 +11,8 @@ The stock Wildman kit consists of the following parts (the weights indicated are
 * 8" x 12" fiberglass coupler - 
 * 8" 4-1 ogive fiberglass nosecone - 
 * 3/16" G10 fiberglass fins - 21.1 oz each
-* 2 G10 coupler rings -  4.8 oz each
-* 2 G10 airframe rings - 5.3 oz each
+* 2 x G10 coupler rings -  4.8 oz each
+* 2 x G10 airframe rings - 5.3 oz each
 * G10 airframe bulkplate - 7.3 oz
 * G10 coupler bulkplate - 6.8 oz
 * 98mm 2-piece fiberglass motor mount (12" - 11.9 oz, 15" - 15.4 oz)
@@ -26,7 +26,17 @@ In addition to these, the following will be used to complete construction:
 * Aeropoxy
 * JB Weld
 * Carbon filler
+* 8 x brass standoffs 
+* 2 x quad screw terminals and mounting bolts
+* 4 x machined aluminum ejection charge caps
 
 # Electronics & Deployment Configuration
+
+* 2 x AltusMetrum Telemetrum flight computers
+* 2 x Lithium Ion Polymer Battery - 3.7v 2500mAh
+* 4 x Molex locking connectors
+* 2 x rotary switches
+
+
 
 # Construction
