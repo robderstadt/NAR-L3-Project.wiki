@@ -4,6 +4,9 @@ My NAR Level 3 project is based off the <a href="https://www.wildmanrocketry.com
 
 # Scale Drawing
 
+* Major dimensions 
+* Calculated center of pressure
+* Aft CG limit
 
 # Components & Design
 
