@@ -19,8 +19,8 @@ The stock Wildman kit consists of the following parts (the weights indicated are
 
 In addition to these, the following will be used to complete construction:
 
-* Aeropack 98mm retainer
-* SC Precision thrust plate
+* Aeropack 98mm retainer 
+* SC Precision thrust plate - 21.0 oz
 * APE removable bulkhead 
 * APE electronics trays drilled for Telemetrum
 * Aeropoxy
