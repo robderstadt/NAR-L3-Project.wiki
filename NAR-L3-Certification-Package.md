@@ -4,15 +4,17 @@ My NAR Level 3 project is based off the <a href="https://www.wildmanrocketry.com
 
 # Scale Drawing
 
-The following was exported from my <a href="https://github.com/robderstadt/NAR-L3-Project/blob/master/rocksim/Gizmo_XL_DD-Updated.rkt">updated Rocksim file</a>:
+The following was exported from my <a href="https://github.com/robderstadt/NAR-L3-Project/blob/master/rocksim/Gizmo_XL_DD-Updated.rkt">Rocksim file</a>:
 
 <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/plans/gizmo_plan.png"/>
 
-* Major dimensions 
+* Length: 76.4835 Inches
+* Diameter: 8.005 Inches
+* Span Diameter: 24.005 Inches
+* Calculated center of pressure: 53.8405 inches from tip of nosecone
+* Aft CG limit: 45.7550 inches from tip of nosecone
 
-
-* Calculated center of pressure
-* Aft CG limit
+These values are for a loaded 3-Grain motor and requires 125 oz of weight in the nosecone. 
 
 # Components & Design
 
