@@ -4,7 +4,13 @@ My NAR Level 3 project is based off the <a href="https://www.wildmanrocketry.com
 
 # Scale Drawing
 
+The following was exported from my <a href="https://github.com/robderstadt/NAR-L3-Project/blob/master/rocksim/Gizmo_XL_DD-Updated.rkt">updated Rocksim file</a>:
+
+<img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/plans/gizmo_plan.png"/>
+
 * Major dimensions 
+
+
 * Calculated center of pressure
 * Aft CG limit
 
