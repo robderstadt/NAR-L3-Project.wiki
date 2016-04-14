@@ -4,7 +4,7 @@ My NAR Level 3 project is based off the <a href="https://www.wildmanrocketry.com
 
 # Scale Drawing
 
-The following was exported from my <a href="https://github.com/robderstadt/NAR-L3-Project/blob/master/rocksim/Gizmo_XL_DD-Updated.rkt">Rocksim file</a>, which has been updated from the original to include the thrust plate and more accurate mass overrides where possible.
+The following was exported from my <a href="https://github.com/robderstadt/NAR-L3-Project/blob/master/rocksim/Gizmo_XL_DD-Updated.rkt">Rocksim file</a>, which has been updated from the original to include the thrust plate, nose weight and more accurate mass overrides where possible.
 
 <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/plans/gizmo_plan.png"/>
 
