@@ -12,10 +12,10 @@ My NAR Level 3 project is based off the <a href="https://www.wildmanrocketry.com
 
 The stock Wildman kit consists of the following parts (the weights indicated are of the actual parts I recieved):
 
-* 8" x 25" slotted fiberglass booster - 
-* 8" x 25" fiberglass payload tube - 
-* 8" x 12" fiberglass coupler - 
-* 8" 4-1 ogive fiberglass nosecone - 
+* 8" x 25" slotted fiberglass booster - 77.1 oz
+* 8" x 25" fiberglass payload tube - 78.5 oz
+* 8" x 12" fiberglass coupler - 47.5 oz
+* 8" 4-1 ogive fiberglass nosecone - 45.7 oz
 * 3/16" G10 fiberglass fins - 21.1 oz each
 * 2 x G10 coupler rings -  4.8 oz each
 * 2 x G10 airframe rings - 5.3 oz each
@@ -44,7 +44,7 @@ In addition to these, the following will be used to complete construction:
 * 2 x rotary switches
 * 8 x brass standoffs
 * 2 x quad screw terminals and mounting bolts
-* 4 x machined aluminum ejection charge caps
+* 4 x machined aluminum ejection charge caps (from Blast Cap Rocketry, now defunct)
 * 2 x pre-sewn shock cords (length, size TBD).
 * 6 x quicklinks
 * 2 x swivels
