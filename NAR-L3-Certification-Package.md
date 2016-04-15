@@ -49,7 +49,7 @@ In addition to these, the following will be used to complete construction:
 * 2 x Lithium Ion Polymer Battery - 3.7v 2500mAh
 * 4 x plastic zip-ties (to secure batteries)
 * 4 x Molex locking connectors
-* 2 x rotary switches
+* 3 x rotary switches
 * 8 x brass standoffs
 * 2 x quad screw terminals and mounting bolts
 * 4 x machined aluminum ejection charge caps (from Blast Cap Rocketry, now defunct)
@@ -57,7 +57,7 @@ In addition to these, the following will be used to complete construction:
 * 6 x quicklinks
 * 2 x swivels
 
-Two identical flight computers will be setup, one as a primary, the other as backup. Telemetrum flight computers run on the 70cm amateur radio band and require a Technician's class license (and callsign) to operate. I will use KD0WDA (my callsign) to operate each unit on a different channel. Power to each flight computer _and_ the computer's built-in on/off circuitry will be controlled by a rotary cam, 2 position (110V and 220V) switch. JST connectors will be used for the battery connections, so the LiPo's can be easily removed. 
+Two identical flight computers will be setup, one as a primary, the other as backup. Telemetrum flight computers run on the 70cm amateur radio band and require a Technician's class license (and callsign) to operate. I will use KD0WDA (my callsign) to operate each unit on a different channel. 
 
 <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/plans/GizmoXL_Wiring.png"/>
 
