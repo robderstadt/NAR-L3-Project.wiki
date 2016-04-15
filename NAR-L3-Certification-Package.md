@@ -57,7 +57,7 @@ In addition to these, the following will be used to complete construction:
 * 6 x quicklinks
 * 2 x swivels
 
-Two identical flight computers will be setup, one as a primary, the other as backup. Telemetrum flight computers run on the 70cm amateur radio band and require a Technician's class license (and callsign) to operate. I will use KD0WDA (my callsign) to operate each unit on a different channel. Power to each flight computer _and_ the computer's built-in on/off circuitry will be controlled by a rotary cam, 2 position (110V and 220V) switch. JST connectors will be used for the battery connections, so the LiPo's can be easily removed. 
+Two identical flight computers will be setup, one as a primary, the other as backup. Telemetrum flight computers run on the 70cm amateur radio band and require a Technician's class license (and callsign) to operate. I will use KD0WDA (my callsign) to operate each unit on a different channel. Power to each flight computer will be controlled by a rotary cam, 2 position (110V and 220V) switch. JST connectors will be used for the battery connections, so the LiPo's can be easily removed. It should be noted that the flight computer is configured to be "always on" with pins 1 & 2 shorted. The switch controls the power to the board, so when applied, the board boots up.
 
 <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/plans/GizmoXL_Wiring.png"/>
 
