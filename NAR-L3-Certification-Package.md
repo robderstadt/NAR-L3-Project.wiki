@@ -71,7 +71,7 @@ _I am also considering adding two micro USB panel mounts to this configuration t
 
 Construction will largely follow the <a href="https://www.wildmanrocketry.com/productimages/Instructions/Wildman/GizmoXLDD.pdf">guide provided by Wildman Rocketry</a>. The actual process for this model are detailed below.
 
-1. Wash, sand, wash motor mount tube and centering rings. Parts were washed with a light dish soap, sanded with 60-grit paper then rinsed and soaked overnight to remove as much debris as possible. The parts will be cleaned again before applying glue.
+1. The aft motor tube and centering rings were washed with a light dish soap, sanded with 60-grit paper then rinsed and soaked overnight to remove as much debris as possible. The parts will be cleaned again before applying adhesive.
 
 2. Three holes where drilled in the aft centering ring to mate with thrust plate. 
 
