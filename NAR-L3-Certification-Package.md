@@ -71,6 +71,24 @@ _I am also considering adding two micro USB panel mounts to this configuration t
 
 Construction will largely follow the <a href="https://www.wildmanrocketry.com/productimages/Instructions/Wildman/GizmoXLDD.pdf">guide provided by Wildman Rocketry</a>. The actual process for this model are detailed below.
 
+1. Wash, sand, wash motor mount tube and centering rings. Parts were washed with a light dish soap, sanded with 60-grit paper then rinsed and soaked overnight to remove as much debris as possible. The parts will be cleaned again before applying glue.
+
+2. Three holes where drilled in the aft centering ring to mate with thrust plate. 
+
+In order to keep the centering ring flush with the fin, a gap is required between it and the thrust plate. I used three 10-32 threaded aluminum spacers as stand-offs (which happens to be just right for aligning the thrust plate and aft centering ring with the fin slots when inserted in the booster tube). They are attached through the forward end of the aft centering ring with 10-32 x 1/2 button-head screws and washers. These will threaded with loctite and permanently bonded in place with JB-Weld (once the motor mount is epoxied in place this hardware will be inaccessible). The thrust plate will be removable, and is attached using three 10-32 x 5/8 screws. 
+
+<img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/thrust_plate.png"/>
+
+<img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/motor_mount_1.png"/>
+
+3. Four holes were drilled in the forward centering to accept two u-bolts (5/16" x 1 3/8" x 2 1/2"). These will be attachment points for the booster recovery harness. They are backed by a large plate and secured permanently with stop-nuts.
+
+4. The entire assembly was dry-fit. The location of the forward centering ring along the motor tube was marked.
+
+<img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/motor_mount_2.png"/>
+
+5. The u-bolts where permanently installed on the forward centering ring and the ring then bonded to the motor mount. The parts were cleaned with solvent to remove any oils that may have resulted from handling during the prior steps.
+
 # Stability evaluation
 
 # Expected performance/flight profile
