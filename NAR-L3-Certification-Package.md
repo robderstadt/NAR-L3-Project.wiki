@@ -91,7 +91,9 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 6. The interior bonding surfaces of the booster were sanded, along with a 1" strip along the exterior fin slots (where the filets will bond). The root sides of the fins where also sanded with 60-grit to ensure a solid bond. All parts where then washed and cleaned with acetone. 
 
-7. The forward centering ring was then bonded into the booster (along with the attached motor tube) using Aeropoxy and 404 filler. The rear centering ring was installed to ensure proper alignment, but not bonded. It will be removed so that internal filets may be made when the fins are installed. This is a deviation from the Wildman directions use an injection technique to create filets. I wanted more control and a visual indication that the bonds where made (in my kit the tubes are black and impossible to verify the bond). 
+7. The forward centering ring was then bonded into the booster (along with the attached motor tube) using Aeropoxy and 404 filler. The ring was positioned so that the u-bolt hardware would not interfere with the fins (i.e. the long washer just clears the area where the fin would bond to the centering ring).
+
+  The rear centering ring was installed to ensure proper alignment, but not bonded. It will be removed so that internal filets may be made when the fins are installed. This is a deviation from the Wildman directions that use an injection technique to create filets. I wanted more control and a visual indication that the bonds where made (in my kit the tubes are black and impossible to verify the bond). 
 
 # Stability evaluation
 
