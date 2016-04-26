@@ -101,10 +101,9 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 8. The fins where tacked into place with JB-Weld along the root edge. When cured, the rear centering ring was removed to provide access to the interior of the body tube so that filets could be made. 
 
-9. Internal filets where made between the fin wall and the motor tube with G5000 epoxy (RocketRoxy). 
+9. Internal filets where made between the fin wall and the motor tube with G5000 epoxy (RocketRoxy) and a small amount of West 404 structural filler. 
 
-10. Internal filets where made between each fin and the wall of the body tube, again using G5000. 
-
+10. Internal filets where made between each fin and the wall of the body tube, again using G5000 and 404 mixture.
  
 # Stability evaluation
 
