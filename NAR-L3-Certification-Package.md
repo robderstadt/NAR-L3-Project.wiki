@@ -103,7 +103,7 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 9. Internal filets where made between the fin wall and the motor tube with G5000 epoxy (RocketRoxy) and a small amount of West 404 structural filler. 
 
-10. Internal filets where made between each fin and the wall of the body tube, again using G5000 and 404 mixture.
+10. Internal filets where made between each fin and the wall of the body tube with G5000 (for these I didn't feel that the 404 was necessary. This epoxy has plenty of thickener in it and was already having a hard time flowing down the length of the joint). 
  
 # Stability evaluation
 
