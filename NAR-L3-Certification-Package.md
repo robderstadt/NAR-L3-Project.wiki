@@ -99,9 +99,13 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
   The rear centering ring was installed to ensure proper alignment, but not bonded. It will be removed so that internal filets may be made when the fins are installed. This is a deviation from the Wildman directions that use an injection technique to create filets. I wanted more control and a visual indication that the bonds where made (in my kit the tubes are black and impossible to verify the bond). 
 
-8. The fins where tacked into place with JB-Weld along the root edge. 
+8. The fins where tacked into place with JB-Weld along the root edge. When cured, the rear centering ring was removed to provide access to the interior of the body tube so that filets could be made. 
 
+9. Internal filets where made between the fin wall and the motor tube with G5000 epoxy (RocketRoxy). 
 
+10. Internal filets where made between each fin and the wall of the body tube, again using G5000. 
+
+ 
 # Stability evaluation
 
 # Expected performance/flight profile
