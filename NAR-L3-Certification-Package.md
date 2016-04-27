@@ -81,6 +81,8 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/motor_mount_1.png"/>
 
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/aft_ring.png"/>
+
 3. Four holes were drilled in the forward centering to accept two u-bolts (5/16" x 1 3/8" x 2 1/2"). These will be attachment points for the booster recovery harness. They are backed by a large plate and secured permanently with stop-nuts.
 
 4. The entire assembly was dry-fit. The location of the forward centering ring along the motor tube was marked. The root edge of the fins have not been sanded yet in this image.
@@ -104,6 +106,10 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 9. Internal filets where made between the fin wall and the motor tube with G5000 epoxy (RocketRoxy) and a small amount of West 404 structural filler. 
 
 10. Internal filets where made between each fin and the wall of the body tube with G5000 (for these I didn't feel that the 404 was necessary. This epoxy has plenty of thickener in it and was already having a hard time flowing down the length of the joint). 
+
+<img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/internal_filets.png"/>
+
+11. The aft centering ring was bonded into place.
  
 # Stability evaluation
 
