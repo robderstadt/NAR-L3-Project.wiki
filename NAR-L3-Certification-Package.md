@@ -117,8 +117,7 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/half_done.png"/>
 
-
-12. The aft centering ring was bonded 
+ 
  
 # Stability evaluation
 
