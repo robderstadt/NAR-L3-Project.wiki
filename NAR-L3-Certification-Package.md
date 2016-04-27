@@ -105,9 +105,9 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 9. Internal filets where made between the fin wall and the motor tube with G5000 epoxy (RocketRoxy) and a small amount of West 404 structural filler. 
 
-10. Internal filets where made between each fin and the wall of the body tube with G5000 (for these I didn't feel that the 404 was necessary. This epoxy has plenty of thickener in it and was already having a hard time flowing down the length of the joint). 
+10. Internal filets where made between each fin and the wall of the body tube with G5000 (for these I didn't feel that the 404 was necessary. This epoxy has plenty of thickener in it and was already having a hard time flowing down the length of the joint). I verified the filets ran the entire length of the fin/tube interface. 
 
-<img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/internal_filets.png"/>
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/internal_filets.png"/>
 
 11. The aft centering ring was bonded into place.
  
