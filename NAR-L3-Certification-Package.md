@@ -65,8 +65,6 @@ The coupler forms a payload bay (albeit with the motor mount running through it 
 
 _I am also considering adding two micro USB panel mounts to this configuration to allow the Telemetrum to be accessed without taking the entire payload bay apart. Because there is no switch band, I'm looking for a clean solution to do this._
 
-
-
 # Construction
 
 Construction will largely follow the <a href="https://www.wildmanrocketry.com/productimages/Instructions/Wildman/GizmoXLDD.pdf">guide provided by Wildman Rocketry</a>. The actual process for this model are detailed below.
@@ -103,9 +101,11 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 8. The fins where tacked into place with JB-Weld along the root edge. When cured, the rear centering ring was removed to provide access to the interior of the body tube so that filets could be made. 
 
-9. Internal filets where made between the fin wall and the motor tube with G5000 epoxy (RocketRoxy) and a small amount of West 406 structural filler. I verified the filets ran the entire length of the fin/tube interface. 
+9. Internal fillets where made between the fin wall and the motor tube with G5000 epoxy (RocketRoxy) and a small amount of West 406 structural filler. I verified the filets ran the entire length of the fin/tube interface. 
 
-10. Internal filets where made between each fin and the wall of the body tube with G5000 (for these I didn't feel that the 406 was necessary. This epoxy has plenty of thickener in it and was already having a hard time flowing down the length of the joint). I made these filets a little lighter than the ones attaching the fins to the motor tube in hopes of keeping the weight down at the rear. 
+10. Internal fillets where made between each fin and the wall of the body tube with G5000 (for these I didn't feel that the 406 was necessary. This epoxy has plenty of thickener in it and was already having a hard time flowing down the length of the joint). I made these fillets a little lighter than the ones attaching the fins to the motor tube in hopes of keeping the weight down at the rear. 
+
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/internal_fillets2.png"/>
 
   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/internal_filets.png"/>
 
@@ -117,10 +117,14 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/half_done.png"/>
 
-12. Filets where made on the exterior side of the aft centering ring where it meets the body and motor tube using JB-Weld.
+12. Fillets where made on the exterior side of the aft centering ring where it meets the body and motor tube using JB-Weld. 
 
-13. 
+   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/fillets.png"/>
+
+13. Fillets where sanded smooth between the airframe and fin. 
  
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/sanded_fillets.png"/>
+   
 # Stability evaluation
 
 # Expected performance/flight profile
