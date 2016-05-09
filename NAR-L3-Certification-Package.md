@@ -119,11 +119,19 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 12. Fillets where made on the exterior side of the aft centering ring where it meets the body and motor tube using JB-Weld. 
 
+   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/aft_ring_fillets.png"/>
+
+13. External fillets were made with G5000 and black pigment. 
+
    <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/fillets.png"/>
 
-13. Fillets where sanded smooth between the airframe and fin. 
+14. Fillets where sanded smooth between the airframe and fin. 
  
   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/sanded_fillets.png"/>
+
+15. Cosmetic imperfections in the fillets where filled with Elmer's Fill 'N Finish.
+
+16. Fillets where sanded again so they will be ready for paint. 
    
 # Stability evaluation
 
