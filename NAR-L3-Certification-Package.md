@@ -129,9 +129,9 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
  
   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/sanded_fillets.png"/>
 
-15. Cosmetic imperfections in the fillets where filled with Elmer's Fill 'N Finish.
+15. Cosmetic imperfections in the fillets where filled with DAP plastic wood, sanded and then primed with grey Rustoleum primer.
 
-16. Fillets where sanded again so they will be ready for paint. 
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/finished_fillets_and_primer.png"/>
    
 # Stability evaluation
 
