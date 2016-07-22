@@ -133,38 +133,56 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/finished_fillets_and_primer.png"/>
 
-16. Sanded av-bay tube to ensure smooth, but snug fit between booster and payload.
+16. Epoxied centering rings and bulkheads together that make up the end-caps of the av-bay.
 
-17. Marked and drilled three holes through the av-bay and payload tube to accept 6-32 fasteners from LumaDyne. These are used to securely attach the av-bay to the upper body during launch.
+17. Drilled holes for u-bolts, blast caps, wiring ports, terminal blocks and all-thread.
 
-18. Marked, drilled and tapped three 2-56 holes between the coupler and booster. These will accept nylon 2-56 shear pins.
+18. Mounted all hardware to end-caps.
 
-19. Marked, drilled and tapped three 4-40 holes in the nose cone and upper body tube. These will accept nylon 4-40 shear pins. I used 4-40 to make this junction stronger than the booster section to prevent early main chute deployment. 
+19. Epoxied center motor tube one end-cap. This av-bay has a motor tube running through it to support larger motor casings.
 
-20 Drilled 1/4" "half hole" where the booster and upper body meet. This is used to index the tubes for alignment and serves as a vent in the payload.
+20. Epoxied above assembly to av-bay, so that one end it permanently attached.
 
-21. Primed entire rocket. Painted upper section yellow, booster black.
+21. Sanded av-bay tube to ensure smooth, but snug fit between booster and payload.
 
-22. Applied automative decal/wrap from StickerShock23.com
+22. Marked and drilled three holes through the av-bay and payload tube to accept 6-32 fasteners from LumaDyne. These are used to securely attach the av-bay to the upper body during launch.
 
-23. Designed custom switch mount in Fusion360 and 3D printed two of them from Shapeways. These hold the electronics switches, but allow them to be secured on the inside of the av-bay of direct and easy access through an access port. I preferred this over trying to mount them to the electronics tray and then align to an access port.
+23. Marked, drilled and tapped three 2-56 holes between the coupler and booster. These will accept nylon 2-56 shear pins.
 
-24. Constructed a set of wiring harnesses for the switches and battery. This places the switch between the positive lead of the battery, allowing a complete break of the circuit. 
+24. Marked, drilled and tapped three 4-40 holes in the nose cone and upper body tube. These will accept nylon 4-40 shear pins. I used 4-40 to make this junction stronger than the booster section to prevent early main chute deployment. 
 
-25. Mounted switches to mounts, drilled access ports and adhered into place with JB-Weld.
+25. Drilled 1/4" "half hole" where the booster and upper body meet. This is used to index the tubes for alignment and serves as a vent in the payload.
 
-26. Designed electronics tray using Fusion360. The tray mounts to one of the all-thread rods running through the av-bay and will hold two Telemetrum flight computers and their lipo batteries. The design was submitted to Shapeways for 3D printing.
+26. Primed entire rocket. Painted upper section yellow, booster black.
 
-27. Powder coated thrust plate yellow to match paint scheme. 
+27. Applied automative decal/wrap from StickerShock23.com
 
-28. Applied "red" thread locker and attached 98mm Aeropac retainer to thrust plate.
+28. Designed custom switch mount in Fusion360 and 3D printed two of them from Shapeways. These hold the electronics switches, but allow them to be secured on the inside of the av-bay of direct and easy access through an access port. I preferred this over trying to mount them to the electronics tray and then align to an access port.
 
-29. Applied "red" thread locker and attached thrust plate to the rocket. The three attachment points where ground down about 1/16 to 1/8 so that the thrust plate was entirely tight against the airframe. <i>In hindsight I would have built this entire assembly differently.</i>
+29. Constructed a set of wiring harnesses for the switches and battery. This places the switch between the positive lead of the battery, allowing a complete break of the circuit. 
 
-30. Ordered recovery gear from FruityChutes:
+30. Mounted switches to mounts, drilled access ports and adhered into place with JB-Weld.
 
-  * 
-   
+31. Designed electronics tray using Fusion360. The tray mounts to one of the all-thread rods running through the av-bay and will hold two Telemetrum flight computers and their lipo batteries. The design was submitted to Shapeways for 3D printing.
+
+32. Powder coated thrust plate yellow to match paint scheme. 
+
+33. Applied "red" thread locker and attached 98mm Aeropac retainer to thrust plate.
+
+34. Applied "red" thread locker and attached thrust plate to the rocket. The three attachment points where ground down about 1/16 to 1/8 so that the thrust plate was entirely tight against the airframe. <i>In hindsight I would have built this entire assembly differently.</i>
+
+35. Took initial rocket weight (33.4lbs with motor casing). Ordered recovery gear based on a target weight of 50lbs from FruityChutes:
+
+ * 2 x 30" Elliptical Parachute - 3.3lb @ 20fps (CFC-30). One will be for the drogue and one will serve as the pilot chute on the deployment bag for the main.
+
+ * 1 x Iris Ultra 96" Standard Parachute - 50lbs @ 20fps (IFC-96). This will be the main chute.
+
+ * 1 x 5.5" & 6" Deployment Bag (CDB-55) - 10" bag length. Deployment bag for the main chute.
+
+ * 2 x 24" Nomex Blanket - 7.5" Airframe (NB-24). These will wrap the drogue and pilot chutes.
+
+ * 1 x Stainless Steel Slider Ring - 1.566" ID (RING-1566). This will be used on the main lines of the main chute to slow deployment (i.e. reduce shock).
+
 # Stability evaluation
 
 # Expected performance/flight profile
