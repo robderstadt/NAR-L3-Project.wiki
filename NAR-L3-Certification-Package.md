@@ -139,6 +139,8 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 18. Mounted all hardware to end-caps.
 
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/av-bay-components.png"/>
+
 19. Epoxied center motor tube one end-cap. This av-bay has a motor tube running through it to support larger motor casings.
 
 20. Epoxied above assembly to av-bay, so that one end it permanently attached.
@@ -157,19 +159,33 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 27. Applied automative decal/wrap from StickerShock23.com
 
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/painted_and_wrapped.png"/>
+
 28. Designed custom switch mount in Fusion360 and 3D printed two of them from Shapeways. These hold the electronics switches, but allow them to be secured on the inside of the av-bay of direct and easy access through an access port. I preferred this over trying to mount them to the electronics tray and then align to an access port.
 
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/switch_mount_render.png"/>
+
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/switch_mount_printed.png"/>
+
 29. Constructed a set of wiring harnesses for the switches and battery. This places the switch between the positive lead of the battery, allowing a complete break of the circuit. 
+
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/wiring_harness.png"/>
 
 30. Mounted switches to mounts, drilled access ports and adhered into place with JB-Weld.
 
 31. Designed electronics tray using Fusion360. The tray mounts to one of the all-thread rods running through the av-bay and will hold two Telemetrum flight computers and their lipo batteries. The design was submitted to Shapeways for 3D printing.
 
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/electronics_tray_render.png"/>
+  
 32. Powder coated thrust plate yellow to match paint scheme. 
 
 33. Applied "red" thread locker and attached 98mm Aeropac retainer to thrust plate.
 
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/retainer_install.png"/>
+
 34. Applied "red" thread locker and attached thrust plate to the rocket. The three attachment points where ground down about 1/16 to 1/8 so that the thrust plate was entirely tight against the airframe. <i>In hindsight I would have built this entire assembly differently.</i>
+
+
 
 35. Took initial rocket weight (33.4lbs with motor casing). Ordered recovery gear based on a target weight of 50lbs from FruityChutes:
 
