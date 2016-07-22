@@ -185,7 +185,7 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 34. Applied "red" thread locker and attached thrust plate to the rocket. The three attachment points where ground down about 1/16 to 1/8 so that the thrust plate was entirely tight against the airframe. <i>In hindsight I would have built this entire assembly differently.</i>
 
-
+   <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/thrust_plate_installed.png"/>
 
 35. Took initial rocket weight (33.4lbs with motor casing). Ordered recovery gear based on a target weight of 50lbs from FruityChutes:
 
