@@ -203,8 +203,6 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 *Waiting on motor selection and delivery of recovery gear.* 
 
-I have not yet added any ballast to balance the rocket, but am considering adding long lead weights to the inside of the upper body tube. This will keep weight out of the nose directly and is easy to install/adjust.  
-
 # Expected performance/flight profile
 
 In order to calculate the total weight of the rocket, I've <i>roughly</i> computed the required nose ballast as follows (based off Bob Dahlqvist's paper):
@@ -254,6 +252,8 @@ motor:
 (1419N / 4.44) = 319lbs, 319lbs / 3 = 106lbs < 54.43lbs projected launch weight
 
 In rocksim, this puts the model to 6555ft AGL, but unfortunately, it will not launch with enough velocity to clear the 8ft. rail with stability. 
+
+Running the M1600 and M2100 give much better results. I'm currently checking on availability of these reloads.
 
 # Pre-launch checklist
 
