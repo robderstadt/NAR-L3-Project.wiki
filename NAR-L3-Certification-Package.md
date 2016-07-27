@@ -207,11 +207,7 @@ I have not yet added any ballast to balance the rocket, but am considering addin
 
 # Expected performance/flight profile
 
-Due to the lack of CTI reloads, I am considering the use of an <a href="http://www.thrustcurve.org/motorsearch.jsp?id=424">AeroTech M1419</a>. Although I do not have a final weight on the rocket (impossible until I have a motor to compute actual CG then install nose weight), I am projecting that the rocket will weight no more than 50lbs at takeoff. 
-
-This gives a thrust to weight ratio of 6.38. This is low, but greater than the required by NAR and is suitable for a calm day. 
-
-In order to calculate the total weight of the rocket, I've computed the required nose ballast as follows (based off Bob Dahlqvist's paper):
+In order to calculate the total weight of the rocket, I've <i>roughly</i> computed the required nose ballast as follows (based off Bob Dahlqvist's paper):
 
 W<sub>n</sub>X<sub>n</sub> = W<sub>r</sub>X<sub>r</sub>
 
@@ -227,13 +223,37 @@ X<sub>r</sub> is the distance of the existing rocket center of gravity from the 
 
 Rearranging the equation yields: W<sub>n</sub> = W<sub>r</sub>(X<sub>r</sub> / X<sub>n</sub>)
 
+In Rocksim, with the M1419 loaded and no mass override, this shows the CG as 53.599 inches from the nose. The center of pressure is 53.8405 inches from the nose. Using these values in the above calculation yields:
 
+X<sub>n</sub> = 53.5991in - 25in = 28.5991in**
 
+W<sub>r</sub> = 709.9229 oz
 
+X<sub>r</sub> = 53.8405in - 8in * 1 (i.e. 1 caliber) --> 45.8405 inches from the nose; 53.5991 - 45.8405 = 7.7586in
 
+** The CG of the nose mass was measured as 25in, which places it at the <i>base</i> of the nose cone. I'm planning to mount the weight in the base, rather the tip so that if there where a catastrophic separation of the nose cone it would tumble, rather than fall ballistically.  
 
+W<sub>n</sub> = 709.9229 oz * (7.7586in / 28.5991in) = 192.5937oz or 12.04 lbs. 
 
+This roughly puts the rocket at a total weight of:
 
+33.4lbs (weight of model, plus casing) + 12.04lbs (nose ballast) + 8.99 (propellant weight of 4077g from ThrustCuve.org) = 54.43lbs. 
+
+Due to the lack of CTI reloads, I am considering the use of an <a href="http://www.thrustcurve.org/motorsearch.jsp?id=424">AeroTech M1419</a>. Although I do not have a final weight on the rocket (impossible until I have a motor to compute actual CG then install nose weight). Assuming a rough takeoff weight of 54.43lbs:
+
+Worse case, this gives a thrust to weight ratio of 5.87, calculated as:
+
+(1419N / 4.44) / 54.43 =  5.87
+
+As a rule of thumb, this is low, but suitable for a calm day. 
+
+Additionally, the maximum allowable weight for a high power rocket permitted per NFPA
+1127 is less than 1/3 of the average certified thrust of the
+motor:
+
+(1419N / 4.44) = 319lbs, 319lbs / 3 = 106lbs < 54.43lbs projected launch weight
+
+In rocksim, this puts the model to 6555ft AGL, but unfortunately, it will not launch with enough velocity to clear the 8ft. rail with stability. 
 
 # Pre-launch checklist
 
