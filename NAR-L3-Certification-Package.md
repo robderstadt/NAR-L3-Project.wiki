@@ -205,7 +205,7 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
 # Expected performance/flight profile
 
-In order to calculate the total weight of the rocket, I've <i>roughly</i> computed the required nose ballast as follows (based off Bob Dahlqvist's paper):
+In order to calculate the total weight of the rocket, I've <i>roughly</i> computed the required nose ballast as follows (based off Bob Dahlqvist's paper <i><a href="http://tccrockets.com/documents/report.pdf">Calculating Required Nose Weight</a></i>):
 
 W<sub>n</sub>X<sub>n</sub> = W<sub>r</sub>X<sub>r</sub>
 
