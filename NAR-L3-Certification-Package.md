@@ -207,7 +207,33 @@ I have not yet added any ballast to balance the rocket, but am considering addin
 
 # Expected performance/flight profile
 
-Due to the lack of CTI reloads, I am planning to use an AeroTech M1419. At the current weight of 33.4lbs without recovery gear or ballast, Rocksim predicts a flight around 10733 AGL, which is under the 12K waiver for the ChiliBlaster event. I suspect the final weight will be closer to 40lbs, which puts the rocket even lower (9135ft AGL). 
+Due to the lack of CTI reloads, I am considering the use of an <a href="http://www.thrustcurve.org/motorsearch.jsp?id=424">AeroTech M1419</a>. Although I do not have a final weight on the rocket (impossible until I have a motor to compute actual CG then install nose weight), I am projecting that the rocket will weight no more than 50lbs at takeoff. 
+
+This gives a thrust to weight ratio of 6.38. This is low, but greater than the required by NAR and is suitable for a calm day. 
+
+In order to calculate the total weight of the rocket, I've computed the required nose ballast as follows (based off Bob Dahlqvist's paper):
+
+W<sub>n</sub>X<sub>n</sub> = W<sub>r</sub>X<sub>r</sub>
+
+where:
+
+W<sub>n</sub> is the nose weight to be added
+
+X<sub>n</sub> is the distance of the nose weight center of gravity to the desired rocket's center of gravity
+
+W<sub>r</sub> is the existing rocket liftoff weight (this includes motor and casing)
+
+X<sub>r</sub> is the distance of the existing rocket center of gravity from the desired <i>new</i> center of gravity
+
+Rearranging the equation yields: W<sub>n</sub> = W<sub>r</sub>(X<sub>r</sub> / X<sub>n</sub>)
+
+
+
+
+
+
+
+
 
 # Pre-launch checklist
 
