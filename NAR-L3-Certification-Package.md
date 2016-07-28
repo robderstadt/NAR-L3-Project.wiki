@@ -199,6 +199,12 @@ Construction will largely follow the <a href="https://www.wildmanrocketry.com/pr
 
  * 1 x Stainless Steel Slider Ring - 1.566" ID (RING-1566). This will be used on the main lines of the main chute to slow deployment (i.e. reduce shock).
 
+36. 3D printed electronics sled arrived today from Shapeways. I tapped all of the screw holes for 4-40 threads. The tray turned out well, although the small through-holes I modeled to secure the Telemetrum antenna where too small. I mounted the telemetrums in place with nylon 4-40 hardware and installed the lipo batteries on the back side. The sled fits snuggly along one the av-bay all-thread rods, keeping things very clean.
+
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/sled2.jpg"/>
+
+  <img src="https://github.com/robderstadt/NAR-L3-Project/blob/master/images/build/sled1.jpg"/>
+
 # Stability evaluation
 
 *Waiting on motor selection and delivery of recovery gear.* 
